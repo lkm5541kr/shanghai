@@ -1,4 +1,4 @@
-var C='shanghai-v26';
+var C='shanghai-v27';
 var FILES=['./','./index.html','./data.bin','./manifest.webmanifest','./icon-192.png','./icon-512.png','./og.jpg'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(C).then(function(c){
